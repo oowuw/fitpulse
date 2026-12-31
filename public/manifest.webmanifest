@@ -1,0 +1,20 @@
+{
+  "name": "体衡 FitPulse · 科学健身与体态改善",
+  "short_name": "体衡 FitPulse",
+  "description": "帮助新手快速制定科学健身计划，帮助长期锻炼者高效记录并持续改善身体问题",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f8f5",
+  "theme_color": "#0c9466",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
